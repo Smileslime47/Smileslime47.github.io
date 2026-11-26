@@ -6,7 +6,7 @@ tags:
   - Skill
 ---
 
-```yaml
+```text
 ---
 name: relay-supervisor
 description: >-

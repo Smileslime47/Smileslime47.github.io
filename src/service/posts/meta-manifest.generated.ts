@@ -1209,6 +1209,17 @@ export const postMetaManifest: Record<string, PostMetaManifestEntry> = {
     },
     "publishedAt": "2024/08/21"
   },
+  "Artificial Intelligence/Skiils/Relay Supervisor 模式（防 1MB 代理超限接力协议）.md": {
+    "frontmatter": {
+      "title": "Relay Supervisor 模式（防 1MB 代理超限接力协议）",
+      "date": "2026/11/26",
+      "tags": [
+        "人工智能",
+        "Skill"
+      ]
+    },
+    "publishedAt": "2026/11/26"
+  },
   "Artificial Intelligence/Skiils/架构检视Skill.md": {
     "frontmatter": {}
   },
